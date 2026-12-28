@@ -1,0 +1,10 @@
+{
+  "id": "pvzhe",
+  "name": "植物大战僵尸杂交重制版",
+  "version": "0.35.1",
+  "downloadUrl": "https://github.com/WuMengAA/xingjikong-plugin-pvz/releases/download/pvz-0.35.1/pvzhe-0.35.1.xjk",
+  "sha256": "e736bf8394a2f4a9594f6ee0f44b35dce7ad0832eb259481e9668f9322c33d3b",
+  "size": 360557314,
+  "package": "plugins/pvzhe-0.35.1.xjk",
+  "minAgentVersion": "0.8.4-rc.1"
+}
