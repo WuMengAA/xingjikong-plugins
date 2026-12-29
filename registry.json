@@ -15,7 +15,7 @@
         "PVZ",
         "外部游戏"
       ],
-      "description": "植物大战僵尸杂交重制版 0.35.1（外部 Godot 游戏插件包，约 338 MiB）。完整原始包，运行依赖与素材全部保留，未做精简。安装后到「小游戏」分组或插件页点启动。",
+      "description": "植物大战僵尸杂交重制版 0.35.1（外部 Godot 游戏插件包，约 356 MiB）。完整原始包，运行依赖与素材全部保留，未做精简。安装后到「小游戏」分组或插件页点启动。",
       "changelog": "v0.35.1\n· 植物大战僵尸杂交重制版 0.35.1 极度精简版\n· 仅移除 C# 编辑器/诊断运行依赖，游戏素材与 PCK 未改（PCK SHA256 822b740f…fe683d6e）\n· 通过外部游戏运行时启动，不注入宿主进程",
       "homepage": "https://github.com/WuMengAA/xingjikong-plugin-pvz",
       "repository": "https://github.com/WuMengAA/xingjikong-plugin-pvz",
