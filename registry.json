@@ -4,7 +4,7 @@
     {
       "id": "pvzhe",
       "name": "植物大战僵尸杂交重制版",
-      "version": "0.35.2",
+      "version": "0.35.1",
       "author": "潜艇伟伟迷（原作）／星集控打包",
       "kind": "download",
       "status": "published",
@@ -15,8 +15,8 @@
         "PVZ",
         "外部游戏"
       ],
-      "description": "植物大战僵尸杂交重制版 0.35.1（外部 Godot 游戏插件包，约 356 MiB）。完整原始包，运行依赖与素材全部保留，未做精简。安装后到「小游戏」分组或插件页点启动。",
-      "changelog": "v0.35.2\n· 取消精简，恢复植物大战僵尸杂交重制版 0.35.1 原始完整运行文件（135 个文件全部保留）\n· 恢复被移除的本地化/运行依赖（含 Mono.Cecil 等），修复进入主菜单时「资源加载失败」\n· 游戏素材与 PCK 未改（PCK SHA256 822b740f…fe683d6e）\n· 通过外部游戏运行时启动，不注入宿主进程",
+      "description": "植物大战僵尸杂交重制版 0.35.1 完整原始插件包（外部 Godot 游戏，约 356 MiB）。运行依赖与素材全部保留，未做精简；修复旧精简包缺少 Mono.Cecil 导致的「资源加载失败」。安装后到「小游戏」分组或插件页点启动。",
+      "changelog": "v0.35.1\n· 植物大战僵尸杂交重制版 0.35.1 完整原始包（已取消精简，135 个文件全部保留）\n· 恢复本地化/运行依赖（含 Mono.Cecil 等），修复进入主菜单时「资源加载失败」\n· 游戏素材与 PCK 未改（PCK SHA256 822b740f…fe683d6e）\n· 通过外部游戏运行时启动，不注入宿主进程",
       "homepage": "https://github.com/WuMengAA/xingjikong-plugin-pvz",
       "repository": "https://github.com/WuMengAA/xingjikong-plugin-pvz",
       "minAgentVersion": "0.8.4-rc.1",
@@ -25,10 +25,10 @@
         "game.external"
       ],
       "runtime": "external",
-      "downloadUrl": "https://github.com/WuMengAA/xingjikong-plugin-pvz/releases/download/pvz-0.35.2/pvzhe-0.35.2.xjk",
-      "package": "plugins/pvzhe-0.35.2.xjk",
-      "sha256": "651634315fb0403ea5d77ff44939f39bec2ca3b49ee889e3ffd1435b4aeba48f",
-      "size": 373214368,
+      "downloadUrl": "https://github.com/WuMengAA/xingjikong-plugin-pvz/releases/download/pvz-0.35.1/pvzhe-0.35.1.xjk",
+      "package": "plugins/pvzhe-0.35.1.xjk",
+      "sha256": "d11f66afc88a3dce63ba756bf75ddf37d923ad43e1ae619b2ab260b7b45d2e09",
+      "size": 373214347,
       "downloads": 0,
       "installs": 0
     }
